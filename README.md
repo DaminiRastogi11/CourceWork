@@ -1,2 +1,2 @@
 # CourceWork
-all my MS assignments
+all my MS(CS) assignments
